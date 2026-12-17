@@ -14,4 +14,7 @@ company's own systems before criminals do. The line (17 words):
 
 > Companies pay me to break into their computers first, before the real burglars find the open window.
 
-`main.ts` writes that single line to `/output/entry.txt`.
+`main.ts` writes that single line to `/output/entry.txt`. Before writing,
+it self-checks the hard rules — exactly one sentence, at most 25 words,
+1–200 characters, no embedded newline — and fails loudly if an edit ever
+breaks one, so a bad tweak can never silently produce an invalid entry.
